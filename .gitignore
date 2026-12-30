@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset is distributed separately and is not included in this repository
+/RealWaste/
+
+# Local operating system files
+.DS_Store
+Thumbs.db
