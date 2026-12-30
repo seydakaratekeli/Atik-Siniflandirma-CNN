@@ -1,4 +1,4 @@
-# Atik-Siniflandirma-CNN
+# Atık Sınıflandırma
 
 RealWaste veri seti kullanılarak atık görüntülerinin 9 sınıfa ayrılması için geliştirilen derin öğrenme projesi. Çalışmada sıfırdan eğitilen CNN, ön eğitimli CNN mimarileri ve Vision Transformer karşılaştırılmıştır.
 
