@@ -5,7 +5,6 @@ RealWaste veri seti kullanılarak atık görüntülerinin 9 sınıfa ayrılması
 ## İçerik
 
 - `notebooks/`: Eğitim, değerlendirme ve model karşılaştırma notebook'u
-- `docs/`: Final proje raporu
 - `models/`: Önbelleğe alınmış veri dosyası
 - `results/`: Eğitim geçmişleri ve model karşılaştırma sonuçları
 - `figures/`: Karışıklık matrisleri, eğitim grafikleri ve veri dağılım görselleri
